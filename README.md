@@ -2,6 +2,10 @@
 
 # Laravel Go Metrics GA4
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-metrics-ga4?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-metrics-ga4/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-metrics-ga4/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-metrics-ga4/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-metrics-ga4?style=flat-square)](LICENSE.md)
+
 [Google Analytics 4](https://developers.google.com/analytics/devguides/reporting/data/v1) Data API client for [Laravel for Go](https://go.laravel.com): visitors, sessions, pageviews, bounce rate, session duration, daily timeseries, top pages, sources, countries, browsers, devices and realtime users. Authenticated with a service account (RS256 JWT bearer grant, signed with the standard library).
 
 The credentials are stored in the database with [laravel-go-settings](https://github.com/jeffersongoncalves/laravel-go-settings), in the same rows as the PHP package (group `metrics-ga4`, service account JSON encrypted with your `APP_KEY`).
